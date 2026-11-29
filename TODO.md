@@ -1,6 +1,6 @@
 # TODO – needforheat-presence-detector-firmware
 
-Open work for this repository, distilled from the earlier NeedForHeat backlog at Windesheim, including the discussions on it (paraphrased and regrouped), and from the 2026 maintenance review.
+Open work for this repository. Done items are removed; what the firmware can do is in the [README](README.md#features).
 
 Items that touch several repositories are written out in full in one *lead* repository; the others list them with a link (→). Keep the details up to date in the lead repository only.
 
@@ -11,7 +11,7 @@ Items that touch several repositories are written out in full in one *lead* repo
 ## Soon: robustness and correctness
 
 - [ ] <a id="btstab"></a>**Stable Bluetooth presence detection.** Research and fix the instability of Bluetooth presence detection. On the old P1 gateway, ESP-NOW and Bluetooth presence detection seemed to interfere with TLS certificate checks (shared Wi-Fi mutex); check the mbedTLS threading settings and mutex use. Keep the Bluetooth Classic name request as the way to count people: it works with every phone that has Bluetooth on (iPhone and Android, no app) and never addresses devices of people who did not consent. BLE recognition by Identity Resolving Key (IRK) misses many Android phones unless an app advertises. Also affects: needforheat-living-room-module-firmware, needforheat-p1-reader-firmware.
-- [ ] <a id="pdbuild"></a>**Presence detector builds again with generic v3.3.0+.** PR #5 fails to link: the `sdkconfig` must enable Bluetooth Classic (and the A2DP/GAP parts the presence detection uses). Then move it to v3.4.0 with the buffer partition. Also affects: needforheat-generic-firmware.
+- [ ] <a id="pdbuild"></a>**Presence detector builds again with a current generic firmware.** It uses generic v3.1.0; the upgrade (open PR #5) fails to link: the `sdkconfig` must enable Bluetooth Classic (and the A2DP/GAP parts the presence detection uses). Then move it to v3.4.0 with the buffer partition. Also affects: needforheat-generic-firmware.
 - [ ] → Upgrade to ESP-IDF 5.5 (WPA3, Wi-Fi 6) — see [needforheat-generic-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/TODO.md#idf)
 - [ ] → Let generic and device-specific code share buttons — see [needforheat-generic-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/TODO.md#buttons)
 - [ ] → Use the ESP-IDF certificate bundle — see [needforheat-generic-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/TODO.md#crtbundle)
