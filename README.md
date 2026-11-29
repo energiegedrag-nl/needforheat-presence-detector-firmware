@@ -46,6 +46,8 @@ The example features all generic firmware tasks.
 Ready:
 * Generic firmware tasks using the [twomes-generic-esp-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware) library, including presence detection based on Bluetooth name requests.
 
+To-do: see [TODO.md](TODO.md).
+
 ## Status
 Project is: _in progress_
 
