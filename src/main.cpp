@@ -2,7 +2,7 @@
 #include <generic_tasks.hpp>
 #include <scheduler.hpp>
 
-constexpr const char *DEVICE_TYPE_NAME = "twomes-presence-detector-firmware";
+constexpr const char *DEVICE_TYPE_NAME = "nfh-presence-detector-firmware";
 
 extern "C" void app_main(void)
 {
