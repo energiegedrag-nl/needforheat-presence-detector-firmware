@@ -1,6 +1,6 @@
 # NeedForHeat Presence Detector example
 
-This is a [template project](https://github.com/energiegedrag-nl/needforheat-presence-detector-firmware/generate) that can be used to create firmware for measurement devices that use the [twomes-generic-esp-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware) library.
+This is a [template project](https://github.com/energiegedrag-nl/needforheat-presence-detector-firmware/generate) that can be used to create firmware for measurement devices that use the [needforheat-generic-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware) library.
 
 > **Own deployment.** This repository is maintained by [energiegedrag-nl](https://github.com/energiegedrag-nl) and deployed under `energiegedrag.nl`. To run your own instance, replace `energiegedrag-nl` by your GitHub organisation and `energiegedrag.nl` by your domain (hosts used: `api.<domain>`, `manuals.<domain>`), consistently in configuration and build settings.
 
@@ -17,7 +17,7 @@ This is a [template project](https://github.com/energiegedrag-nl/needforheat-pre
 * [Credits](#credits)
 
 ## General info
-The NeedForHeat Presence Detector primarily serves as an example and template repository how to create firmware that uses the [twomes-generic-esp-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware) library. Nevertheless, it can be used in  measurement campaigns that require occupancy detection using Bluetooth name requests.
+The NeedForHeat Presence Detector primarily serves as an example and template repository how to create firmware that uses the [needforheat-generic-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware) library. Nevertheless, it can be used in  measurement campaigns that require occupancy detection using Bluetooth name requests.
 
 ## Measurements
 
@@ -28,10 +28,10 @@ A NeedForHeat Presence Detector measurement device, in addition to [generic data
 | Bluetooth | `occupancy__p` | [-]  | %u                                                                  | 0:10:00                                  | number of smartphones responding to Bluetooth name request |
 
 ## Deploying
-To deploy this software, see the [deploying section in the twomes-generic-esp-firmware library documentation](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/docs/deploying/prerequisites.md). The firmware needed can be found as a [release from this repository](https://github.com/energiegedrag-nl/needforheat-presence-detector-firmware/releases).
+To deploy this software, see the [deploying section in the needforheat-generic-firmware library documentation](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/docs/deploying/prerequisites.md). The firmware needed can be found as a [release from this repository](https://github.com/energiegedrag-nl/needforheat-presence-detector-firmware/releases).
 
 ## Developing
-To develop software for, or based on this software, see the [developing section in the twomes-generic-esp-firmware library documentation](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/docs/starting/prerequisites.md)
+To develop software for, or based on this software, see the [developing section in the needforheat-generic-firmware library documentation](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/docs/starting/prerequisites.md)
 
 ## Supported devices
 This example was tested on:
@@ -44,7 +44,7 @@ This example still needs to be tested n:
 The example features all generic firmware tasks.
 
 Ready:
-* Generic firmware tasks using the [twomes-generic-esp-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware) library, including presence detection based on Bluetooth name requests.
+* Generic firmware tasks using the [needforheat-generic-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware) library, including presence detection based on Bluetooth name requests.
 
 To-do: see [TODO.md](TODO.md).
 
@@ -72,7 +72,7 @@ Thanks to the authors and contributors of the original:
 
 We use and gratefully acknowlegde the efforts of the makers of the following source code and libraries:
 * [ESP-IDF](https://github.com/espressif/esp-idf), by Espressif Systems, licensed under [Apache License 2.0](https://github.com/espressif/esp-idf/blob/9d34a1cd42f6f63b3c699c3fe8ec7216dd56f36a/LICENSE)
-* [twomes-generic-esp-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware), by [Research group Energy Transition, Windesheim University of Applied Sciences](https://windesheim.nl/energietransitie), licensed under [Apache License 2.0](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/LICENSE.md)
+* [needforheat-generic-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware), by [Research group Energy Transition, Windesheim University of Applied Sciences](https://windesheim.nl/energietransitie), licensed under [Apache License 2.0](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/LICENSE.md)
 
 ### AI assistance
 
